@@ -3,7 +3,7 @@
 <p style="text-align: justify;" data-start="660" data-end="922">Before you optimise your ad, you need to understand how buyers use the platform. Most users scan listings quickly, compare prices, look at photos first, and only then read descriptions. If your ad does not grab attention in the first few seconds, buyers move on.</p>
 <p style="text-align: justify;" data-start="924" data-end="1053">That means your price, headline, images, and opening description all need to work together to stop the scroll and invite enquiry.</p>
 <p style="text-align: justify;" data-start="924" data-end="1053"></p>
-<p data-start="924" data-end="1053"><img src="https://i2.au.reastatic.net/original/b3b7d7cd4721baa84c21d6d4721449fe3c0a6b22a4cdfe1d49a467ffe69ab119/142163028-image-I.jpg" border="0" alt="" width="500" height="3024" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p data-start="924" data-end="1053"><img src="https://sbho-com.s3.ap-southeast-2.amazonaws.com/2692a187-72b.jpg" border="0" alt="" width="500" height="375" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p style="text-align: justify;" data-start="924" data-end="1053"></p>
 <h2><strong>Choose the Right Advertising Package</strong></h2>
 <p style="text-align: justify;" data-start="1101" data-end="1345">One of the biggest mistakes private sellers make is choosing the cheapest option without a strategy. While budget listings can work, higher-tier packages usually generate more enquiries because they offer better placement and longer visibility.</p>
